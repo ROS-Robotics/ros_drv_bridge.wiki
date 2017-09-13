@@ -7,6 +7,6 @@ ROS_DRV_BRIDGE 程序就是建立在上层软件ROS系统与底盘实时控制�
 **程序功能架构图**
 
 
-![](http://www.easy-water.cn/img/bridge1_v2.png)
+![](http://www.easy-water.cn/img/bridge1_v3.png)
 
 
