@@ -9,7 +9,7 @@ ROS_DRV_BRIDGE 程序就是建立在上层软件ROS系统与底盘实时控制�
 
 ![](http://www.easy-water.cn/img/bridge1_v3.png)
 
-**Robot Drive-Kit 套件组成：
+### Robot Drive-Kit 套件组成：
  包括有 2个直驱6.5吋轮毂电机车轮和驱动器，一个内置IMU的底盘控制器。
 
 ![](http://www.easy-water.cn/img/bridge_v5.jpg)
