@@ -11,7 +11,8 @@ ROS_DRV_BRIDGE 程序就是建立在上层软件ROS系统与底盘实时控制�
 
 ### Robot Drive-Kit 套件组成：
  包括有 2个直驱6.5吋轮毂电机车轮和驱动器，一个内置IMU的底盘控制器。
-
+ 车轮前进速度控制范围：0.01米/秒 ~ 1米/秒
+ 控制误差 < 5%
 ![](http://www.easy-water.cn/img/bridge_v5.jpg)
 
 
