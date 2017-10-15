@@ -18,7 +18,7 @@ ROS_DRV_BRIDGE 程序就是建立在上层软件ROS系统与底盘实时控制�
 
 ![](http://www.easy-water.cn/img/bridge_v5.jpg)
 
-安装到通用轮式开发平台的说明
+已安装到通用轮式开发平台的介绍
 
 https://github.com/ROS-Robotics/Webot-ROS-Setup-Docment/wiki/Webot-通用轮式机器人开发平台说明详解
 
